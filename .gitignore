@@ -1,0 +1,26 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Frontend
+node_modules/
+frontend/dist/
+
+# Local database
+cloudguard.db
+*.db
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
